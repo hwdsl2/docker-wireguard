@@ -22,7 +22,7 @@ Docker-образ для запуска сервера WireGuard VPN. Основ
 - **Без Docker:** [Скрипт установки WireGuard](https://github.com/hwdsl2/wireguard-install/blob/master/README-ru.md)
 - **VPN:** [OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-ru.md), [IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-ru.md), [Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-ru.md)
 - **AI:** [Стек ИИ на своём сервере](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для локальных LLM, чата, RAG, голосовых функций и инструментов ИИ
-- **Книги:** [Comprehensive VPN server guide](https://books2read.com/vpn) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide)
+- **Книги:** [Comprehensive VPN server guide](https://books2read.com/vpn?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Быстрый старт
 
@@ -290,7 +290,7 @@ Status: Image is up to date for hwdsl2/wireguard-server:latest
 
 ## Дополнительная литература
 
-📚 Подробнее о защите вашей конфиденциальности в интернете читайте в книге [Privacy Tools in the Age of AI](https://books2read.com/privacy).
+📚 Подробнее о защите вашей конфиденциальности в интернете читайте в книге [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon).
 
 ## Лицензия
 

@@ -22,7 +22,7 @@
 - **不使用 Docker：** [WireGuard 安裝腳本](https://github.com/hwdsl2/wireguard-install/blob/master/README-zh-Hant.md)
 - **VPN：** [OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-zh-Hant.md)、[IPsec VPN](https://github.com/hwdsl2/docker-ipsec-vpn-server/blob/master/README-zh-Hant.md)、[Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-zh-Hant.md)
 - **AI：** [自架 AI 套件](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh-Hant.md)，用於本機 LLM、聊天、RAG、語音和 AI 工具
-- **書籍：** [VPN 伺服器完整指南](https://books2read.com/vpnzht) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide)
+- **書籍：** [VPN 伺服器完整指南](https://books2read.com/vpnzht?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## 快速開始
 
@@ -290,7 +290,7 @@ Status: Image is up to date for hwdsl2/wireguard-server:latest
 
 ## 延伸閱讀
 
-📚 如需瞭解更多保護線上隱私的方法，請參閱 [Privacy Tools in the Age of AI](https://books2read.com/privacy)。
+📚 如需瞭解更多保護線上隱私的方法，請參閱 [Privacy Tools in the Age of AI](https://books2read.com/privacy?store=amazon)。
 
 ## 授權條款
 
